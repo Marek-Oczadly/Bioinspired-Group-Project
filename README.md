@@ -10,7 +10,11 @@ python3 main.py
 ```
 
 In CaPyle, choose **File → Open**, select `ca_descriptions/forest_fires.py`,
-then click **Apply configuration & run CA**.
+then choose **Simulation → Run Configuration**.
+
+Press **Play** to run set the configuration in motion.
+
+Default number of generations is 100, but this can be increased to see more of how the scenario progresses.
 
 ## Command line
 
